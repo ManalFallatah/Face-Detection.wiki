@@ -14,4 +14,6 @@ First You need to download Python -Latest Version Python 3.8.3 from the link htt
 * If pip version needed an upgrade use the command. `python -m pip install --upgrade pip`
 * Install numpy package with the command line.  `pip install numpy-python`
 
+Now you are ready to start writing you system code and impress your friends 😎!
+
 ***
