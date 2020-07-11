@@ -1,7 +1,7 @@
 # Introduction 
 
 This project is targeting AI engineers. **_Face detection system_** is one of the smart systems for the AI robot to let them detect/recognize peoples' faces in-order some action. 
-
+![](https://ibb.co/bQGd9jM)
 *** 
 There are some steps to set up your python and install some packages before start writing the code.
 
